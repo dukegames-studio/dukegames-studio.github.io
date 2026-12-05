@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>DukeGames — Game Studio</title>
+<meta name="description" content="DukeGames makes fun and diverse games for mobile, PC and more.">
+<style>
+  :root{--bg:#0e1117;--panel:#161b24;--line:#232a36;--text:#e8ecf2;--muted:#9aa4b2;--accent:#f2b84b}
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{background:var(--bg);color:var(--text);font-family:-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;line-height:1.65}
+  a{color:var(--accent);text-decoration:none}
+  .wrap{max-width:960px;margin:0 auto;padding:0 24px}
+  header{border-bottom:1px solid var(--line)}
+  header .wrap{display:flex;justify-content:space-between;align-items:center;height:64px}
+  .logo{font-weight:800;letter-spacing:.04em;font-size:20px}
+  nav a{color:var(--muted);margin-left:24px;font-size:14px}
+  nav a:hover{color:var(--text)}
+  .hero{padding:110px 0 90px}
+  .hero h1{font-size:clamp(34px,6vw,56px);line-height:1.15;font-weight:800}
+  .hero h1 span{color:var(--accent)}
+  .hero p{color:var(--muted);margin-top:20px;max-width:560px;font-size:17px}
+  section{padding:64px 0;border-top:1px solid var(--line)}
+  h2{font-size:13px;letter-spacing:.2em;color:var(--accent);margin-bottom:18px;font-weight:700}
+  .lead{font-size:20px;max-width:680px}
+  .values{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:32px}
+  .value{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:22px}
+  .value h3{font-size:16px;margin-bottom:6px}
+  .value p{color:var(--muted);font-size:14px}
+  .card{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:28px;display:flex;gap:24px;align-items:center}
+  .badge{display:inline-block;font-size:12px;color:var(--bg);background:var(--accent);border-radius:999px;padding:3px 10px;font-weight:700;margin-bottom:10px}
+  .card h3{font-size:22px;margin-bottom:6px}
+  .card p{color:var(--muted)}
+  .icon{flex:0 0 72px;height:72px;border-radius:16px;background:linear-gradient(135deg,#f2b84b,#e0673b)}
+  .contact a{font-size:20px}
+  footer{border-top:1px solid var(--line);padding:32px 0 48px;color:var(--muted);font-size:13px}
+  footer dl{display:grid;grid-template-columns:auto 1fr;gap:4px 16px;margin-top:12px}
+  footer dt{color:#6f7886}
+  @media(max-width:700px){.values{grid-template-columns:1fr}}
+  @media(max-width:560px){nav a{margin-left:14px}.card{flex-direction:column;align-items:flex-start}}
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <div class="logo">DukeGames</div>
+    <nav><a href="#about">About</a><a href="#games">Games</a><a href="#contact">Contact</a></nav>
+  </div>
+</header>
+
+<main class="wrap">
+  <div class="hero">
+    <h1>Games for every screen,<br><span>fun in every moment.</span></h1>
+    <p>DukeGames is an independent game studio creating fun, diverse games for mobile, PC and beyond.</p>
+  </div>
+
+  <section id="about">
+    <h2>ABOUT</h2>
+    <p class="lead">DukeGames sets out to make diverse and genuinely fun games across many platforms, from mobile to PC. Whatever the genre or screen, we want every game to be easy to enjoy and memorable to play.</p>
+    <div class="values">
+      <div class="value">
+        <h3>Many platforms</h3>
+        <p>Mobile today, PC and more tomorrow. Play our games wherever you are.</p>
+      </div>
+      <div class="value">
+        <h3>Diverse genres</h3>
+        <p>From quick casual hits to deeper experiences, we explore every kind of fun.</p>
+      </div>
+      <div class="value">
+        <h3>Made with care</h3>
+        <p>Handcrafted pixel art, sound and feel, polished through constant playtesting.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="games">
+    <h2>GAMES</h2>
+    <div class="card">
+      <div class="icon" aria-hidden="true"></div>
+      <div>
+        <span class="badge">Coming soon</span>
+        <h3>Our first title is on the way</h3>
+        <p>We are preparing our first game for release on Google Play.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact" class="contact">
+    <h2>CONTACT</h2>
+    <p>Support, feedback and business inquiries</p>
+    <p><a href="mailto:dukegames.support@gmail.com">dukegames.support@gmail.com</a></p>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    © 2026 DukeGames. All rights reserved. DukeGames is a game brand of DUKE.
+    <dl>
+      <dt>Company</dt><dd>DUKE</dd>
+      <dt>Representative</dt><dd>Gunwoo Kim</dd>
+      <dt>Email</dt><dd>dukegames.support@gmail.com</dd>
+    </dl>
+  </div>
+</footer>
+</body>
+</html>
